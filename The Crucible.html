@@ -1050,7 +1050,7 @@
 </h1>
 
 <p class="hero-sub">
-  Crafted by <br> <em style="font-size: 1.2em;">Ademola Bayode</em> <br> Test your reasoning without any shortcuts
+  Crafted by <br> <em>Ademola Bayode</em> <br> Test your reasoning without any shortcuts
   Pure reasoning — submit your answers via WhatsApp.
 </p>
 
@@ -1263,7 +1263,6 @@
         </div>
       </div>
     </article>
-
     <!-- ── ANSWER CARD 2 ────────────────────────────── -->
     <article class="answer-card reveal">
       <div class="answer-card-top">
@@ -1290,10 +1289,88 @@
         </div>
       </div>
     </article>
+<article class="answer-card reveal">
+      <div class="answer-card-top">
+      <div class="answer-callout callout-bg-rose">
+        <div class="callout-number">?</div>
+        <div class="callout-label">Mini Quiz 03</div>
+      </div>
+      <div class="answer-body">
+        <div class="answer-seg-tag atag-rose">Medium Challenge</div>
+        <h3 class="answer-title">Which odd number becomes even when the first letter is removed?</h3>
+        <p class="answer-text">A word puzzle that combines language and logic to test your lateral thinking.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px;">
+        <button class="submit-btn btn-rose" onclick="checkAnswer(3, 'FIVE')" style="background: rgba(158,58,74,.3); box-shadow: none;">
+          Five
+        </button>
+        <button class="submit-btn btn-rose" onclick="checkAnswer(3, 'NINE')" style="background: rgba(158,58,74,.3); box-shadow: none;">
+          Nine
+        </button>
+        <button class="submit-btn btn-rose" onclick="checkAnswer(3, 'SEVEN')" style="background: rgba(158,58,74,.3); box-shadow: none;">
+          Seven
+        </button>
+        </div>
+        <div id="result-3" style="margin-top: 16px; display: none; padding: 12px 16px; border-radius: 8px; font-size: 14px; font-weight: 600;"></div>
+      </div>
+      </div>
+    </article>
 
+    <!-- ── ANSWER CARD 4 (HARD) ────────────────────── -->
+    <article class="answer-card reveal">
+      <div class="answer-card-top">
+      <div class="answer-callout callout-bg-gold">
+        <div class="callout-number">?</div>
+        <div class="callout-label">Mini Quiz 04</div>
+      </div>
+      <div class="answer-body">
+        <div class="answer-seg-tag atag-gold">Hard Challenge</div>
+        <h3 class="answer-title">If a book costs $12 and is on sale for 25% off, what's the final price?</h3>
+        <p class="answer-text">A percentage discount problem that requires careful calculation.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px;">
+        <button class="submit-btn btn-gold" onclick="checkAnswer(4, '7')" style="background: rgba(201,150,58,.3); box-shadow: none;">
+          $7
+        </button>
+        <button class="submit-btn btn-gold" onclick="checkAnswer(4, '9')" style="background: rgba(201,150,58,.3); box-shadow: none;">
+          $9
+        </button>
+        <button class="submit-btn btn-gold" onclick="checkAnswer(4, '10')" style="background: rgba(201,150,58,.3); box-shadow: none;">
+          $10
+        </button>
+        </div>
+        <div id="result-4" style="margin-top: 16px; display: none; padding: 12px 16px; border-radius: 8px; font-size: 14px; font-weight: 600;"></div>
+      </div>
+      </div>
+    </article>
+
+    <!-- ── ANSWER CARD 5 (VERY HARD) ───────────────── -->
+    <article class="answer-card reveal">
+      <div class="answer-card-top">
+      <div class="answer-callout callout-bg-teal">
+        <div class="callout-number">?</div>
+        <div class="callout-label">Mini Quiz 05</div>
+      </div>
+      <div class="answer-body">
+        <div class="answer-seg-tag atag-teal">Very Hard Challenge</div>
+        <h3 class="answer-title">A man is twice as old as his son. In 10 years, he will be 1.5 times as old. How old is the son now?</h3>
+        <p class="answer-text">An algebraic word problem that tests logical reasoning and equation solving.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px;">
+        <button class="submit-btn btn-teal" onclick="checkAnswer(5, '10')" style="background: rgba(26,122,110,.3); box-shadow: none;">
+          10 years
+        </button>
+        <button class="submit-btn btn-teal" onclick="checkAnswer(5, '20')" style="background: rgba(26,122,110,.3); box-shadow: none;">
+          20 years
+        </button>
+        <button class="submit-btn btn-teal" onclick="checkAnswer(5, '15')" style="background: rgba(26,122,110,.3); box-shadow: none;">
+          15 years
+        </button>
+        </div>
+        <div id="result-5" style="margin-top: 16px; display: none; padding: 12px 16px; border-radius: 8px; font-size: 14px; font-weight: 600;"></div>
+      </div>
+      </div>
+    </article>
     <script>
       function checkAnswer(questionNum, answer) {
-        const correctAnswers = { 1: 'blue', 2: '3' };
+        const correctAnswers = { 1: 'blue', 2: '3', 3: 'SEVEN', 4: '9', 5: '20' };
         const resultDiv = document.getElementById(`result-${questionNum}`);
         const isCorrect = answer === correctAnswers[questionNum];
         
